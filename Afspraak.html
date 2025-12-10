@@ -1,0 +1,66 @@
+<html lang="nl">
+    <head>
+       <meta charset="utf-8">
+       <title>Tandartspraktijk KiesKeurig</title>
+       <body>
+        <h1>Tandartsafspraak</h1>
+        <p>Tandartsenpraktijk KiesKeurig, gevestigd op een centrale locatie in Amsterdam, is in 2002 opgericht met als uitgangspunt een compleet aanbod aan mondzorg. Onze missie is om een optimale zorg te leveren. Wij streven naar kwaliteit, zorgvuldige behandelingen en persoonlijk advies.
+
+We werken volgens de laatste richtlijnen in een modern en ruim ingerichte praktijk. Een prettige omgeving om behandeld te worden. U bent hier van harte welkom!</p>
+<figure>
+<img
+src="pexels-cedric-fauntleroy-4269274.jpg" 
+alt="Team" title="KiesKeurig praktijk" width="300" height="200">
+<img
+src="pexels-fr3nks-305567.jpg"
+alt="Praktijk" title="KiesKeurig praktijk" width="300">
+<img
+src="pexels-shvetsa-3845625.jpg"
+alt="Customer" title="KiesKeurig praktijk" width="300">
+</figure>
+
+<fieldset>
+<form>
+<legend><h3>Persoonlijke gegevens</h3></legend><br>
+<label for="naam">Naam:</label>
+<input id="naam" type="text" name="naam"><br><br>
+<input type="radio" name="geslacht" value="man" checked>Man
+<input type="radio" name="geslacht" value="vrouw">Vrouw
+<input type="radio" name="geslacht" value="anders">Anders <br><br>
+<label for="adres">Adres:</label>
+<input type="text" id="adres" name="adres"><br><br>
+<label for="postcode">Postcode:</label>
+<input type="text" id="postcode" name="postcode"><br><br>
+<label for=" woonplaats">Woonplaats:</label>
+<input type="text" id="woonplaats" name="woonplaats"><br><br>
+<label for=" telefoonnummer">Telefoonnummer:</label>
+<input type="text" id="Telefoonnummer" name="Telefoonnummer"><br><br>
+</fieldset>
+
+<fieldset>
+<legend><h3>Inschrijvingsinformatie</h3></legend><br>
+<b> Beschrijving van uw klachten</b><br>
+<input type="checkbox" name="onderwerpen"
+value="pijn of gevoeligheid">Pijn of gevoeligheid<br>
+<input type="checkbox" name="onderwerpen"
+value="Probleem aan tandvlees">Probleem aan tandvlees<br>
+<input type="checkbox" name="onderwerpen"
+value="Beschadiging aan tand of kies">Beschadiging aan tand of kies <br>
+<input type="checkbox" name="onderwerpen"
+value="Overige klachten">Overige klachten <br><br>
+<i><p>Stuur eventueel een foto van uw klacht</p></i>
+<input type="file" id="profielfoto" name="profielfoto"><br><br>
+</fieldset><br>
+
+<fieldset>
+<legend><h3>Toelichting van uw klachten</h3></legend><br>
+<td><p>Bechrijf uw klachten </p></td>
+<td><textarea name ="bericht" maxlength ="1500">
+</textarea></td></tr><br>
+<p> Selecteer uw gewenste afspraakdatum</p>
+<input type="date" name="datum" max="2080-12-31"><br><br>
+</fieldset><br>
+<form id="contactform" action="https://formspree.io/f/mvgebwlw" method="post"><input type="submit" name="Afspraakmaken" placeholder="Uw naam">
+</form>
+</body>
+</html>
